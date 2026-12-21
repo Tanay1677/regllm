@@ -519,3 +519,8 @@ package name.
 
 Plug-ins are Python code that runs when you use `--source`, so install only
 packages you trust.
+
+A plug-in source is responsible for its own text: its `position` must match
+the rights you actually hold, and regllm's rule that it never fetches text
+from sources marked user-supplied in [legal-positions.md](legal-positions.md)
+applies to plug-ins too.
