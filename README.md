@@ -93,15 +93,30 @@ Full list: [docs/scope.md](docs/scope.md).
 
 ## Try it in five minutes
 
-You need [uv](https://docs.astral.sh/uv/). No cloud account or credentials.
+You need git, make and [uv](https://docs.astral.sh/uv/). No cloud account or
+credentials. To install uv on macOS or Linux:
 
 ```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
+On Windows, see [uv's install page](https://docs.astral.sh/uv/getting-started/installation/).
+Then get regllm and run the example:
+
+```bash
+git clone https://github.com/esploro-group/regllm.git
+cd regllm
 make try
 ```
 
 This builds records from the example regulations, exports them for Hugging
 Face TRL and scores a set of sample answers. The steps are in
 [examples/try/README.md](examples/try/README.md).
+
+The last table should show an overall score of 0.497. That is expected: the
+sample answers are a deliberate mix of good and bad ones. The
+[five-minute tour](docs/demos/01-five-minute-tour.md#5-read-the-score-table)
+explains each column.
 
 For guided walkthroughs with expected output, see [docs/demos](docs/demos/README.md).
 
